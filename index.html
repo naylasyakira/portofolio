@@ -1,31 +1,43 @@
-<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Erina Nayla | Data Analyst Portfolio</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<style>
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Erina Nayla | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
+
         body {
             line-height: 1.5;
             overflow-x: hidden;
         }
+
         .glass-card {
             background: rgba(255, 255, 255, 0.8);
             backdrop-filter: blur(12px);
             border: 1px solid rgba(226, 232, 240, 1);
         }
+
         .project-card:hover {
             border-bottom-width: 2px;
             border-bottom-color: #1A3C5E;
             box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
         }
     </style>
-<script id="tailwind-config">
+    <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
@@ -102,310 +114,419 @@
                         "headline-md": ["Inter"]
                     },
                     fontSize: {
-                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
-                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
-                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                        "label-sm": ["13px", {"lineHeight": "16px", "fontWeight": "500"}],
-                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
                     }
                 },
             },
         }
     </script>
 </head>
+
 <body class="bg-surface text-on-surface font-body-md text-body-md">
-<!-- Top Navigation -->
-<nav class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant shadow-sm transition-all duration-300">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter flex justify-between items-center h-20">
-<span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Portofolio</span>
-<!-- Desktop Links -->
-<div class="hidden md:flex items-center gap-8">
-<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#about">About</a>
-<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
-<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#portfolio">Projects</a>
-<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#education">Education</a>
-<a class="px-6 py-2 bg-primary-container text-on-primary rounded-lg font-bold hover:shadow-lg active:scale-95 transition-all" href="#contact">Contact</a>
-</div>
-<!-- Mobile Menu Toggle -->
-<button class="md:hidden p-2 text-primary" id="mobile-menu-btn">
-<span class="material-symbols-outlined text-3xl">menu</span>
-</button>
-</div>
-<!-- Mobile Dropdown -->
-<div class="hidden md:hidden absolute top-20 left-0 w-full bg-surface-container-lowest border-b border-outline-variant p-6 flex flex-col gap-4 shadow-xl" id="mobile-menu">
-<a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#about">About</a>
-<a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#skills">Skills</a>
-<a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#portfolio">Portfolio</a>
-<a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#education">Education</a>
-<a class="mt-4 w-full h-[48px] flex items-center justify-center bg-primary text-on-primary rounded-lg font-bold" href="#contact">Contact</a>
-</div>
-</nav>
-<!-- Hero Section -->
-<section class="pt-32 pb-16 md:pt-48 md:pb-24 overflow-hidden">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-<div class="md:col-span-7 lg:col-span-8 flex flex-col items-center md:items-start text-center md:text-left">
-<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-primary mb-6">
+    <!-- Top Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant shadow-sm transition-all duration-300">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter flex justify-between items-center h-20">
+            <span class="font-headline-md text-headline-md font-bold text-primary tracking-tight">Portofolio</span>
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                    href="#about">About</a>
+                <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                    href="#skills">Skills</a>
+                <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                    href="#portfolio">Projects</a>
+                <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                    href="#education">Education</a>
+                <a class="px-6 py-2 bg-primary-container text-on-primary rounded-lg font-bold hover:shadow-lg active:scale-95 transition-all"
+                    href="#contact">Contact</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden p-2 text-primary" id="mobile-menu-btn">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div class="hidden md:hidden absolute top-20 left-0 w-full bg-surface-container-lowest border-b border-outline-variant p-6 flex flex-col gap-4 shadow-xl"
+            id="mobile-menu">
+            <a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#about">About</a>
+            <a class="font-headline-md text-headline-md py-2 border-b border-outline-variant" href="#skills">Skills</a>
+            <a class="font-headline-md text-headline-md py-2 border-b border-outline-variant"
+                href="#portfolio">Portfolio</a>
+            <a class="font-headline-md text-headline-md py-2 border-b border-outline-variant"
+                href="#education">Education</a>
+            <a class="mt-4 w-full h-[48px] flex items-center justify-center bg-primary text-on-primary rounded-lg font-bold"
+                href="#contact">Contact</a>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 md:pt-48 md:pb-24 overflow-hidden">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7 lg:col-span-8 flex flex-col items-center md:items-start text-center md:text-left">
+
+                <h1
+                    class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-primary mb-6">
                     Erina Nayla Syakira Salsabila
                 </h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-10">
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-10">
                     Turning raw data into insights that drive smarter business decisions.
                 </p>
-<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-<a class="px-8 h-[48px] flex items-center justify-center bg-primary text-on-primary rounded-lg font-bold hover:shadow-xl active:scale-95 transition-all" href="#portfolio">View Projects</a>
+                <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                    <a class="px-8 h-[48px] flex items-center justify-center bg-primary text-on-primary rounded-lg font-bold hover:shadow-xl active:scale-95 transition-all"
+                        href="#portfolio">View Projects</a>
 
-</div>
-</div>
-<div class="md:col-span-5 lg:col-span-4 relative group">
-<div class="absolute inset-0 bg-primary-container rounded-3xl rotate-3 group-hover:rotate-6 transition-transform"></div>
-<div class="relative bg-surface rounded-3xl overflow-hidden shadow-2xl aspect-[4/5]">
-<img alt="Erina Nayla Syakira Salsabila" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGxRxBtJRYdtXgyxUJGYFm0letjPHQ3uKw5ibGxA_Tun-FuN3rQqhaftk1cnzgeIfC2ImXsUZCf2BxjNwK6FONGcdjtGTOJ20b_J6lYZokKFi1IUm_gzq6l17rm1kVe885O9xjKIcyHOT6CKVkpuAkkt2ERWq5JGkGCd3kxXcMK_P8NvEI6VpsgjPLFleaUJMXBOq9bgnKxxZqQQ5fDfOuXMf15YXG9_TmDkD7Z8tF5IrI0Lr3T0HBaaBED6aC0TqD1zaLfj4avivOjQ">
-</div>
-</div>
-</div>
-</section>
-<!-- About Section -->
-<section class="py-20 bg-surface-container-low" id="about">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-<div class="lg:col-span-5">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-8">About Me</h2>
-<p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed mb-6">
-                        I'm a Sistem Informasi student at Universitas Bakrie with a strong interest in data analytics and business intelligence. I enjoy exploring datasets to uncover patterns that drive smarter decisions from segmenting customers using RFM analysis to building churn prediction models and designing interactive dashboards.
+                </div>
+            </div>
+            <div class="md:col-span-5 lg:col-span-4 relative group">
+                <div
+                    class="absolute inset-0 bg-primary-container rounded-3xl rotate-3 group-hover:rotate-6 transition-transform">
+                </div>
+                <div class="relative bg-surface rounded-3xl overflow-hidden shadow-2xl aspect-[4/5]">
+                    <img alt="Erina Nayla Syakira Salsabila" class="w-full h-full object-cover"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGxRxBtJRYdtXgyxUJGYFm0letjPHQ3uKw5ibGxA_Tun-FuN3rQqhaftk1cnzgeIfC2ImXsUZCf2BxjNwK6FONGcdjtGTOJ20b_J6lYZokKFi1IUm_gzq6l17rm1kVe885O9xjKIcyHOT6CKVkpuAkkt2ERWq5JGkGCd3kxXcMK_P8NvEI6VpsgjPLFleaUJMXBOq9bgnKxxZqQQ5fDfOuXMf15YXG9_TmDkD7Z8tF5IrI0Lr3T0HBaaBED6aC0TqD1zaLfj4avivOjQ">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-20 bg-surface-container-low" id="about">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5">
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-8">About Me</h2>
+                    <p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed mb-6">
+                        I'm a Sistem Informasi student at Universitas Bakrie with a strong interest in data analytics
+                        and business intelligence. I enjoy exploring datasets to uncover patterns that drive smarter
+                        decisions from segmenting customers using RFM analysis to building churn prediction models and
+                        designing interactive dashboards.
                     </p>
-<p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed">
-                        Currently expanding my skill set across Python, SQL, Excel, and Tableau to become a well-rounded Data Analyst, with every project built independently from raw data to business recommendation.
+                    <p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed">
+                        Currently expanding my skill set across Python, SQL, Excel, and Tableau to become a well-rounded
+                        Data Analyst, with every project built independently from raw data to business recommendation.
                     </p>
-</div>
-<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
-<!-- Why Hire Cards -->
-<div class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary text-4xl mb-4">analytics</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">Multi-Tool Fluency</h3>
-<p class="text-on-surface-variant text-body-md">Most fresh graduates know one or two tools. I've built 
-real, working projects across Python, SQL, Excel, and Tableau proving I can adapt to whatever tech stack a team relies on.</p>
-</div>
-<div class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary text-4xl mb-4">code</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">End-to-End Ownership</h3>
-<p class="text-on-surface-variant text-body-md">Every project was built from scratch: sourcing the 
-dataset, cleaning the data, running the analysis, and deploying the 
-final result not just following a tutorial.</p>
-</div>
-<div class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary text-4xl mb-4">assignment_turned_in</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">Business-First Thinking</h3>
-<p class="text-on-surface-variant text-body-md">I don't stop at charts and numbers. Every analysis ends 
-with a clear, actionable business recommendation because data only 
-matters if it leads to a decision.</p>
-</div>
-<div class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
-<span class="material-symbols-outlined text-primary text-4xl mb-4">groups</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">Self-Driven Learner</h3>
-<p class="text-on-surface-variant text-body-md">I completed the Google Data Analytics Professional 
-Certificate and built five independent portfolio projects without 
-being asked. Curiosity is my default mode.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Technical Skills Section -->
-<section class="py-20 bg-surface" id="skills">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Technical Skills</h2>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-<div class="flex flex-col items-center gap-4 group">
-<div class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
-<span class="material-symbols-outlined text-4xl">terminal</span>
-</div>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Python</span>
-</div>
-<div class="flex flex-col items-center gap-4 group">
-<div class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
-<span class="material-symbols-outlined text-4xl">database</span>
-</div>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">SQL</span>
-</div>
-<div class="flex flex-col items-center gap-4 group">
-<div class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
-<span class="material-symbols-outlined text-4xl">table_chart</span>
-</div>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Tableau</span>
-</div>
-<div class="flex flex-col items-center gap-4 group">
-<div class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
-<span class="material-symbols-outlined text-4xl">grid_on</span>
-</div>
-<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Excel</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Portfolio Section -->
-<section class="py-20 bg-surface-container-lowest" id="portfolio">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-4 text-center md:text-left">Featured Projects</h2>
-<p class="text-on-surface-variant font-body-lg mb-12 text-center md:text-left max-w-2xl">A collection of data-driven projects showcasing end-to-end analysis from raw data to business recommendations.</p>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<!-- Project 1 -->
-<div class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
-<div class="aspect-video relative overflow-hidden bg-surface-dim">
-<img alt="Project visualization" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBETeXGn1zs3lxuR4trmnGc-WKOMBLcV1cB5WoRzT58w-Eze2YZL6eEAO0bs5TWzsQSQR7S5hDgMICRczNGYpeu-il3IFEPvXOHQ1xlTf6nhhT2dirT87yv-QNBIbkdJxHPcPYR09aBF95X5FKs5FwDhdMiEzhbf62_HCe2WHbu_Okk_wIA9X-1S5wZXETPr3CErXQ_T_Y1T6pC-gOUWeQJRkzOBMAa7WgJ2t0MPWZU9MbJPcFoYfyA0zMOOdpnRMYU5hZ8rIq_C54">
-</div>
-<div class="p-6 flex flex-col grow">
-<span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Predictive Analytics</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">Telecom Customer Churn Prediction</h3>
-<p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Predicting which customers are likely to leave before they do."</p>
-<p class="text-on-surface-variant text-body-md mb-6 grow">Built and compared Logistic Regression and Random Forest models on 7,000+ telecom records, achieving 0.84 ROC-AUC. Identified contract type, tenure, and monthly charges as top churn predictors.</p>
-<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4" href="https://github.com/naylasyakira/project-churn" target="_blank" rel="noopener noreferrer">View Project <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-</div>
-</div>
-<!-- Project 2 -->
-<div class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
-<div class="aspect-video relative overflow-hidden bg-surface-dim">
-<img alt="Project visualization" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE2WaU7xnzveJMwe3NQw6sqkLBvJVmBaIzN5h54PTFQO5wXytv29yo8Z4xzl-rhlEYMLLxHfEssykGNzVGKJzOvJNtJ0p5dX9CWfuRSyJF97UBAgxg9LplxrFqgHu8gx2Ra26SMBpOvRnvNoDyTFbSN9VtAWkjCV--xp0C4C1d6EV1mEYdKtp2dH6jSYyk1Mvu_FaXGoS1D50I3V2yc9AxK-Bg5MGAdV987PhRli9Y1tA64CPh97rzLPI1nrDMh7n1bAu-DNfumqI">
-</div>
-<div class="p-6 flex flex-col grow">
-<span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Business Intelligence</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">HR Employee Attrition Dashboard</h3>
-<p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Helping HR teams see attrition risk before it becomes a resignation."</p>
-<p class="text-on-surface-variant text-body-md mb-6 grow">Interactive Tableau dashboard analyzing 1,470 employee records combining KPI tracking, departmental breakdowns, and a satisfaction heatmap revealing attrition rates as high as 47%.</p>
-<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4" href="https://github.com/naylasyakira/project-hr-attrition-tableau" target="_blank" rel="noopener noreferrer">View Project <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-</div>
-</div>
-<!-- Project 3 -->
-<div class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
-<div class="aspect-video relative overflow-hidden bg-surface-dim">
-<img alt="Project visualization" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJuWiKVEtJvc_GhNl7uNodfwAj0IrBFfTb0ZBhMSJ_6XH2Q27jmBFeaUvkySOWIWdgYD6qH3jj5Q2ZuE6VokqxZk269Hwla2QBb7ZwT9dp0h_oy8P5dW8mO_LkR8eI2O7mrQo-gopMUS14s_J_JC-zl9aXKQhOk0NM8Le9O5IprV9C-cKqZQSN8M6Lj6T9MDpPWaDR6h5UibhO3Y9BRPDMlM7LMTXYAdcLUAVJcIRTBd8MQItFitqapQMGPsJmkHeyT0G-09MyZ3o">
-</div>
-<div class="p-6 flex flex-col grow">
-<span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Customer Analysis</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">E-Commerce Sales Analysis &amp; RFM Segmentation</h3>
-<p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Turning 100,000+ transactions into a customer retention playbook."</p>
-<p class="text-on-surface-variant text-body-md mb-6 grow">Analyzed Olist e-commerce data, segmenting 90,000+ customers into six behavioral groups using RFM analysis delivering targeted marketing recommendations per segment.</p>
-<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4" href="https://github.com/naylasyakira/project-ecommerce" target="_blank" rel="noopener noreferrer">View Project <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-</div>
-</div>
-<!-- Project 4 -->
-<div class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
-<div class="aspect-video relative overflow-hidden bg-surface-dim">
-<img alt="Project visualization" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxq1oFONWvKWeNcB3jcHujIoofaTJc-glb142DO8Zg9rnfv1mU4HmGe71EdvQ0WHDBRtnWE8FGZKxeAiaAHr6UD-HHEgl9IefAaajfdbuqxsfKQFqwZFHK1o9C2rxm0N5UmYBneWVfcP4lPRWwNq7ZnEfNqY7i_Cil1c-ASPhnjtoD3A6bfesp8Jn8e6SFCKyHb-_8KmeDHRuruia6zuXV9ur36j6OKMBFOB6R8ou5RkN_OrKMZZwpfyLkdwEtBCDBXp-SyxP-DSQ">
-</div>
-<div class="p-6 flex flex-col grow">
-<span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Excel Dashboards</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">Retail Sales Dashboard</h3>
-<p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"A self-service analytics dashboard — built entirely in Excel."</p>
-<p class="text-on-surface-variant text-body-md mb-6 grow">Interactive dashboard with KPI cards, dynamic slicers, and XLOOKUP-driven regional target tracking revealing that discounts above 20% strongly correlate with losses.</p>
-<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4" href="https://github.com/naylasyakira/project-retail-sales-dashboard" target="_blank" rel="noopener noreferrer">View Project <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-</div>
-</div>
-<!-- Project 5 -->
-<div class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full md:col-span-2 lg:col-span-1">
-<div class="aspect-video relative overflow-hidden bg-surface-dim">
-<img alt="GIS Map" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS1b57yXYnY6B0f_H2iu01ErX9Ax-lRZS3qJB3xAknUMId7WsYd1TpbFDLdKYMebFeqZUD11iBrajr7Pl3xDC-8o1g8w3FVrCTvGR5dLEuBpvLsn941tmLOj-cFiUJTjy4vHvtA5FY9cUql-lC6stk4Fgc-MSpELbNCPQ0DCDxVUZRiGtBzcL-M_xpEIEodWgYfS9D-sMXaqWY3hmvCNL5ltP8_6rN4hOF2zxBhavZKvBscagBLp1lbGmbVAmjd1trQG4z0AHy08M">
-</div>
-<div class="p-6 flex flex-col grow">
-<span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">GIS &amp; Web Mapping</span>
-<h3 class="font-headline-md text-headline-md text-primary mb-2">GIS Analysis &amp; WebGIS — Milan</h3>
-<p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"From static thematic map to a live, interactive web application."</p>
-<p class="text-on-surface-variant text-body-md mb-6 grow">Spatial analysis on Milan's commercial infrastructure using QGIS, then built and deployed a fully interactive WebGIS application with Leaflet.js accessible live in the browser.</p>
-<div class="flex flex-wrap gap-4 mt-auto">
-<a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4" href="https://gis-milan-komersial-jaringan-jalan-seven.vercel.app/" target="_blank" rel="noopener noreferrer">View Live WebGIS <span class="material-symbols-outlined text-sm">open_in_new</span></a>
-<a class="inline-flex items-center gap-2 text-on-surface-variant font-bold hover:text-primary transition-colors" href="https://github.com/naylasyakira/GIS-Milan-Komersial-Jaringan-Jalan" target="_blank" rel="noopener noreferrer">GitHub <span class="material-symbols-outlined text-sm">link</span></a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Credentials Section -->
-<section class="py-20 bg-surface-container-high/30">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Credentials</h2>
-<div class="glass-card p-8 md:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-<div class="md:col-span-7">
-<span class="font-label-sm text-label-sm text-secondary uppercase tracking-[0.2em] mb-4 block">Professional Certificate</span>
-<h3 class="font-headline-xl text-headline-xl text-primary mb-6">Google Data Analytics</h3>
-<p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed mb-8">
-                        Completed a 9-course program covering data cleaning, analysis, visualization, SQL, Tableau, and Python equivalent to entry-level Data Analyst competencies.
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Why Hire Cards -->
+                    <div
+                        class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-4">analytics</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Multi-Tool Fluency</h3>
+                        <p class="text-on-surface-variant text-body-md">Most fresh graduates know one or two tools. I've
+                            built
+                            real, working projects across Python, SQL, Excel, and Tableau proving I can adapt to
+                            whatever tech stack a team relies on.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-4">code</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">End-to-End Ownership</h3>
+                        <p class="text-on-surface-variant text-body-md">Every project was built from scratch: sourcing
+                            the
+                            dataset, cleaning the data, running the analysis, and deploying the
+                            final result not just following a tutorial.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-4">assignment_turned_in</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Business-First Thinking</h3>
+                        <p class="text-on-surface-variant text-body-md">I don't stop at charts and numbers. Every
+                            analysis ends
+                            with a clear, actionable business recommendation because data only
+                            matters if it leads to a decision.</p>
+                    </div>
+                    <div
+                        class="p-8 bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-4">groups</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Self-Driven Learner</h3>
+                        <p class="text-on-surface-variant text-body-md">I completed the Google Data Analytics
+                            Professional
+                            Certificate and built five independent portfolio projects without
+                            being asked. Curiosity is my default mode.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Technical Skills Section -->
+    <section class="py-20 bg-surface" id="skills">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter">
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Technical Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="flex flex-col items-center gap-4 group">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
+                        <span class="material-symbols-outlined text-4xl">terminal</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Python</span>
+                </div>
+                <div class="flex flex-col items-center gap-4 group">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
+                        <span class="material-symbols-outlined text-4xl">database</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">SQL</span>
+                </div>
+                <div class="flex flex-col items-center gap-4 group">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
+                        <span class="material-symbols-outlined text-4xl">table_chart</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Tableau</span>
+                </div>
+                <div class="flex flex-col items-center gap-4 group">
+                    <div
+                        class="w-20 h-20 flex items-center justify-center bg-surface-container-high rounded-2xl group-hover:bg-primary-container group-hover:text-on-primary transition-all duration-300">
+                        <span class="material-symbols-outlined text-4xl">grid_on</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Excel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="py-20 bg-surface-container-lowest" id="portfolio">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter">
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-4 text-center md:text-left">Featured Projects
+            </h2>
+            <p class="text-on-surface-variant font-body-lg mb-12 text-center md:text-left max-w-2xl">A collection of
+                data-driven projects showcasing end-to-end analysis from raw data to business recommendations.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div
+                    class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="aspect-video relative overflow-hidden bg-surface-dim">
+                        <img alt="Project visualization"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBETeXGn1zs3lxuR4trmnGc-WKOMBLcV1cB5WoRzT58w-Eze2YZL6eEAO0bs5TWzsQSQR7S5hDgMICRczNGYpeu-il3IFEPvXOHQ1xlTf6nhhT2dirT87yv-QNBIbkdJxHPcPYR09aBF95X5FKs5FwDhdMiEzhbf62_HCe2WHbu_Okk_wIA9X-1S5wZXETPr3CErXQ_T_Y1T6pC-gOUWeQJRkzOBMAa7WgJ2t0MPWZU9MbJPcFoYfyA0zMOOdpnRMYU5hZ8rIq_C54">
+                    </div>
+                    <div class="p-6 flex flex-col grow">
+                        <span
+                            class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Predictive
+                            Analytics</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Telecom Customer Churn
+                            Prediction</h3>
+                        <p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Predicting which
+                            customers are likely to leave before they do."</p>
+                        <p class="text-on-surface-variant text-body-md mb-6 grow">Built and compared Logistic Regression
+                            and Random Forest models on 7,000+ telecom records, achieving 0.84 ROC-AUC. Identified
+                            contract type, tenure, and monthly charges as top churn predictors.</p>
+                        <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4"
+                            href="#">View Project <span
+                                class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div
+                    class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="aspect-video relative overflow-hidden bg-surface-dim">
+                        <img alt="Project visualization"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE2WaU7xnzveJMwe3NQw6sqkLBvJVmBaIzN5h54PTFQO5wXytv29yo8Z4xzl-rhlEYMLLxHfEssykGNzVGKJzOvJNtJ0p5dX9CWfuRSyJF97UBAgxg9LplxrFqgHu8gx2Ra26SMBpOvRnvNoDyTFbSN9VtAWkjCV--xp0C4C1d6EV1mEYdKtp2dH6jSYyk1Mvu_FaXGoS1D50I3V2yc9AxK-Bg5MGAdV987PhRli9Y1tA64CPh97rzLPI1nrDMh7n1bAu-DNfumqI">
+                    </div>
+                    <div class="p-6 flex flex-col grow">
+                        <span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Business
+                            Intelligence</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">HR Employee Attrition Dashboard
+                        </h3>
+                        <p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Helping HR teams see
+                            attrition risk before it becomes a resignation."</p>
+                        <p class="text-on-surface-variant text-body-md mb-6 grow">Interactive Tableau dashboard
+                            analyzing 1,470 employee records combining KPI tracking, departmental breakdowns, and a
+                            satisfaction heatmap revealing attrition rates as high as 47%.</p>
+                        <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4"
+                            href="#">View Project <span
+                                class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div
+                    class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="aspect-video relative overflow-hidden bg-surface-dim">
+                        <img alt="Project visualization"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJuWiKVEtJvc_GhNl7uNodfwAj0IrBFfTb0ZBhMSJ_6XH2Q27jmBFeaUvkySOWIWdgYD6qH3jj5Q2ZuE6VokqxZk269Hwla2QBb7ZwT9dp0h_oy8P5dW8mO_LkR8eI2O7mrQo-gopMUS14s_J_JC-zl9aXKQhOk0NM8Le9O5IprV9C-cKqZQSN8M6Lj6T9MDpPWaDR6h5UibhO3Y9BRPDMlM7LMTXYAdcLUAVJcIRTBd8MQItFitqapQMGPsJmkHeyT0G-09MyZ3o">
+                    </div>
+                    <div class="p-6 flex flex-col grow">
+                        <span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Customer
+                            Analysis</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">E-Commerce Sales Analysis &amp;
+                            RFM Segmentation</h3>
+                        <p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"Turning 100,000+
+                            transactions into a customer retention playbook."</p>
+                        <p class="text-on-surface-variant text-body-md mb-6 grow">Analyzed Olist e-commerce data,
+                            segmenting 90,000+ customers into six behavioral groups using RFM analysis delivering
+                            targeted marketing recommendations per segment.</p>
+                        <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4"
+                            href="#">View Project <span
+                                class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div
+                    class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full">
+                    <div class="aspect-video relative overflow-hidden bg-surface-dim">
+                        <img alt="Project visualization"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxq1oFONWvKWeNcB3jcHujIoofaTJc-glb142DO8Zg9rnfv1mU4HmGe71EdvQ0WHDBRtnWE8FGZKxeAiaAHr6UD-HHEgl9IefAaajfdbuqxsfKQFqwZFHK1o9C2rxm0N5UmYBneWVfcP4lPRWwNq7ZnEfNqY7i_Cil1c-ASPhnjtoD3A6bfesp8Jn8e6SFCKyHb-_8KmeDHRuruia6zuXV9ur36j6OKMBFOB6R8ou5RkN_OrKMZZwpfyLkdwEtBCDBXp-SyxP-DSQ">
+                    </div>
+                    <div class="p-6 flex flex-col grow">
+                        <span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">Excel
+                            Dashboards</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Retail Sales Dashboard</h3>
+                        <p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"A self-service
+                            analytics dashboard built entirely in Excel."</p>
+                        <p class="text-on-surface-variant text-body-md mb-6 grow">Interactive dashboard with KPI cards,
+                            dynamic slicers, and XLOOKUP-driven regional target tracking revealing that discounts above
+                            20% strongly correlate with losses.</p>
+                        <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4"
+                            href="#">View Project <span
+                                class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div
+                    class="project-card group bg-surface border border-outline-variant rounded-xl overflow-hidden transition-all duration-300 flex flex-col h-full md:col-span-2 lg:col-span-1">
+                    <div class="aspect-video relative overflow-hidden bg-surface-dim">
+                        <img alt="GIS Map"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMWPHvoNttxwoQCDbclB5_xGXg0zoIpPLCqJEui6bT4XTy-vb-JAUWZW5SIchxU7vyq74OLS28hFW3W0psXv0WGDDgOFMC0xq2y9Qvmf9ZZYJ3MMPOGuD-EtfukRPWHPQNIfQ74rXcsAn64qMRu4z-gtA3NUro38XpgnWOFD5xjbkNvqs6WthdMDrWevCGRzua7hFgLyxfHeXf_eCG-ECoXYu5qp4sEdUnUkdX4noqrMlMRdW9s7WUX4gdabMuBSAY0ykKtbgoBw9_Yg">
+                    </div>
+                    <div class="p-6 flex flex-col grow">
+                        <span class="font-label-sm text-label-sm text-secondary mb-2 uppercase tracking-wider">GIS &amp;
+                            REMOTE SENSING</span>
+                        <h3 class="font-headline-md text-headline-md text-primary mb-2">Vegetation Change Analysis
+                            Kabupaten Bogor</h3>
+                        <p class="text-on-surface-variant font-body-md text-body-md italic mb-4">"From satellite pixels
+                            to a decision-ready sustainability dashboard."</p>
+                        <p class="text-on-surface-variant text-body-md mb-6 grow">Classified and monitored vegetation
+                            cover change across Kabupaten Bogor (2024–2025) using Sentinel-2 imagery and Random Forest
+                            (96.67% accuracy), then transformed raster results into an interactive WebGIS dashboard for
+                            spatial and temporal insight.</p>
+                        <div class="flex flex-wrap gap-4 mt-auto">
+                            <a class="inline-flex items-center gap-2 text-secondary font-bold hover:underline decoration-2 underline-offset-4"
+                                href="https://uas-bogor-vegetasi.vercel.app" target="_blank"
+                                rel="noopener noreferrer">View Live WebGIS <span
+                                    class="material-symbols-outlined text-sm">open_in_new</span></a>
+                            <a class="inline-flex items-center gap-2 text-on-surface-variant font-bold hover:text-primary transition-colors"
+                                href="https://github.com/destaarahayu/uas_bogor_vegetasi" target="_blank"
+                                rel="noopener noreferrer">GitHub <span
+                                    class="material-symbols-outlined text-sm">link</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Credentials Section -->
+    <section class="py-20 bg-surface-container-high/30">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter">
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center">Credentials</h2>
+            <div class="glass-card p-8 md:p-12 rounded-3xl grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-7">
+                    <span
+                        class="font-label-sm text-label-sm text-secondary uppercase tracking-[0.2em] mb-4 block">Professional
+                        Certificate</span>
+                    <h3 class="font-headline-xl text-headline-xl text-primary mb-6">Google Data Analytics</h3>
+                    <p class="text-on-surface-variant font-body-lg text-body-lg leading-relaxed mb-8">
+                        Completed a 9-course program covering data cleaning, analysis, visualization, SQL, Tableau, and
+                        Python equivalent to entry-level Data Analyst competencies.
                     </p>
-<div class="flex flex-wrap gap-6 items-center">
-<div class="bg-surface-container-lowest px-4 py-2 border border-outline-variant rounded-lg">
-<p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Credential ID</p>
-<p class="font-mono text-primary font-bold">0NO9RH2X207A</p>
-</div>
-<a class="px-6 py-3 bg-primary text-on-primary rounded-xl font-bold flex items-center gap-2 hover:shadow-xl active:scale-95 transition-all" href="https://www.coursera.org/account/accomplishments/specialization/certificate/0NO9RH2X207A" target="_blank">Verify Certificate <span class="material-symbols-outlined">verified</span></a>
-</div>
-</div>
-<div class="md:col-span-5 flex justify-center">
-<img alt="Google Data Analytics Certificate" class="max-w-full h-auto rounded-lg shadow-2xl border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcJEDlXTktUrmgcEVMVcCffDTIAZShW2aadoOJ2rAwEXqxma6XkQmeU1-ZxgufaY0zvXxULsTpnodYTI75pLBwoSF_cqlaXDwfQIB94AULmt7ueKDKqpKL0ndB9AAQcfF3VmcznWx7tQBGN082RUoA_gplv9BjWWPMe8DyK6OjyBWR9LjohXpYa9piAA6HOY052fslLQnF6TX3IefKuDaKJLMMnS1wphfm5oaHsx4uhem1XT_Nvh97adsVMbQ_tyCYz8qrdAj-Fn0">
-</div>
-</div>
-</div>
-</section>
-<!-- Background / Education Section -->
-<section class="py-20 bg-surface" id="education">
-<div class="max-w-container-max mx-auto px-6 md:px-gutter">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center md:text-left">Education</h2>
-<div class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-8 flex flex-col md:flex-row gap-12 items-start">
-<div class="w-32 h-32 flex-shrink-0 bg-surface-container rounded-2xl overflow-hidden flex items-center justify-center p-4">
-<img alt="Universitas Bakrie Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfL87hIBFxd-zPYQfZtO21ZqaId5FH9CrHpRkuGyRbtBiQsjTPZ0N3qEAc-B3KuekWBo_pD_Y5Ty2iYfftiJu8JAm3tHfn0AUZagiDe-nq2VdJNh0JF4xoaOvBqoDNzA1i5aFXZKf9RBVwIE8h7mnxpgOtH8fPzw0cmosynFBYi7Bsgv0ze5wVirg2SR_PfYyXB3tF9iEmvQLXBPVZ6x10oQ8mbJxKcoV7hL4-NXxo5UGx3i2pDsCoEVAib_rOrxKsyHbQxqK_NjM">
-</div>
-<div class="flex-grow">
-<div class="flex flex-col md:flex-row md:justify-between md:items-center mb-6">
-<div>
-<h3 class="font-headline-md text-headline-md text-primary">Universitas Bakrie</h3>
-<p class="text-secondary font-bold text-body-lg">Bachelor of Information Systems</p>
-</div>
-<span class="font-label-sm text-label-sm bg-primary-container text-on-primary px-4 py-1 rounded-full mt-2 md:mt-0">2023 — 2026</span>
-</div>
-<div class="space-y-4">
-<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Key Coursework</h4>
-<div class="flex flex-wrap gap-2">
-<span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Database Systems</span>
-<span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Data Mining</span>
-<span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Business Intelligence</span>
-<span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Statistics</span>
-<span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Algorithm &amp; Programming</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Footer / Contact Section -->
-<section id="contact" class="bg-primary-container py-20 px-6 md:px-gutter">
-  <div class="max-w-container-max mx-auto text-center">
-    <h2 class="text-headline-lg-mobile md:text-headline-lg font-bold text-on-primary mb-2">Let's Connect</h2>
-    <p class="text-sm md:text-body-md text-on-primary-container mb-12">Open to Data Analyst internship opportunities.</p>
-    
-    <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-10">
-      <a href="mailto:erinanayla.s.s@gmail.com" class="flex items-center gap-3 group">
-        <span class="material-symbols-outlined text-[20px] text-on-primary-container">mail</span>
-        <span class="text-[15px] text-on-primary font-mono break-all">erinanayla.s.s@gmail.com</span>
-      </a>
-      <a href="https://www.linkedin.com/in/erina-nayla-syakira-salsabila/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
-        <span class="material-symbols-outlined text-[20px] text-on-primary-container">share</span>
-        <span class="text-[15px] text-on-primary">linkedin.com/in/erina-nayla-syakira-salsabila</span>
-      </a>
-      <a href="https://github.com/naylasyakira" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
-        <span class="material-symbols-outlined text-[20px] text-on-primary-container">terminal</span>
-        <span class="text-[15px] text-on-primary">github.com/naylasyakira</span>
-      </a>
-    </div>
+                    <div class="flex flex-wrap gap-6 items-center">
+                        <div class="bg-surface-container-lowest px-4 py-2 border border-outline-variant rounded-lg">
+                            <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Credential ID</p>
+                            <p class="font-mono text-primary font-bold">0NO9RH2X207A</p>
+                        </div>
+                        <a class="px-6 py-3 bg-primary text-on-primary rounded-xl font-bold flex items-center gap-2 hover:shadow-xl active:scale-95 transition-all"
+                            href="https://coursera.org/verify/professional-cert/0NO9RH2X207A" target="_blank">Verify
+                            Certificate <span class="material-symbols-outlined">verified</span></a>
+                    </div>
+                </div>
+                <div class="md:col-span-5 flex justify-center">
+                    <img alt="Google Data Analytics Certificate"
+                        class="max-w-full h-auto rounded-lg shadow-2xl border border-outline-variant"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcJEDlXTktUrmgcEVMVcCffDTIAZShW2aadoOJ2rAwEXqxma6XkQmeU1-ZxgufaY0zvXxULsTpnodYTI75pLBwoSF_cqlaXDwfQIB94AULmt7ueKDKqpKL0ndB9AAQcfF3VmcznWx7tQBGN082RUoA_gplv9BjWWPMe8DyK6OjyBWR9LjohXpYa9piAA6HOY052fslLQnF6TX3IefKuDaKJLMMnS1wphfm5oaHsx4uhem1XT_Nvh97adsVMbQ_tyCYz8qrdAj-Fn0">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Background / Education Section -->
+    <section class="py-20 bg-surface" id="education">
+        <div class="max-w-container-max mx-auto px-6 md:px-gutter">
+            <h2 class="font-headline-lg text-headline-lg text-primary mb-12 text-center md:text-left">Education</h2>
+            <div
+                class="bg-surface-container-lowest border border-outline-variant rounded-2xl p-8 flex flex-col md:flex-row gap-12 items-start">
+                <div
+                    class="w-32 h-32 flex-shrink-0 bg-surface-container rounded-2xl overflow-hidden flex items-center justify-center p-4">
+                    <img alt="Universitas Bakrie Logo" class="w-full h-full object-contain"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfL87hIBFxd-zPYQfZtO21ZqaId5FH9CrHpRkuGyRbtBiQsjTPZ0N3qEAc-B3KuekWBo_pD_Y5Ty2iYfftiJu8JAm3tHfn0AUZagiDe-nq2VdJNh0JF4xoaOvBqoDNzA1i5aFXZKf9RBVwIE8h7mnxpgOtH8fPzw0cmosynFBYi7Bsgv0ze5wVirg2SR_PfYyXB3tF9iEmvQLXBPVZ6x10oQ8mbJxKcoV7hL4-NXxo5UGx3i2pDsCoEVAib_rOrxKsyHbQxqK_NjM">
+                </div>
+                <div class="flex-grow">
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-6">
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-primary">Universitas Bakrie</h3>
+                            <p class="text-secondary font-bold text-body-lg">Bachelor of Information Systems</p>
+                        </div>
+                        <span
+                            class="font-label-sm text-label-sm bg-primary-container text-on-primary px-4 py-1 rounded-full mt-2 md:mt-0">2023
+                            — 2026</span>
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Key
+                            Coursework</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Database
+                                Systems</span>
+                            <span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Data Mining</span>
+                            <span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Business
+                                Intelligence</span>
+                            <span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Statistics</span>
+                            <span class="px-4 py-2 bg-surface-container-high rounded-lg text-body-md">Algorithm &amp;
+                                Programming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer / Contact Section -->
+    <section id="contact" class="bg-primary-container py-20 px-6 md:px-gutter">
+        <div class="max-w-container-max mx-auto text-center">
+            <h2 class="text-headline-lg-mobile md:text-headline-lg font-bold text-on-primary mb-2">Let's Connect</h2>
+            <p class="text-sm md:text-body-md text-on-primary-container mb-12">Open to Data Analyst internship
+                opportunities.</p>
 
-    <div class="w-full h-px bg-on-primary-container/20 mt-12 mb-6"></div>
-    
-    <p class="text-label-sm text-on-primary-container">© 2026 Erina Nayla Syakira Salsabila. Built with intention.</p>
-  </div>
-</section>
-<script>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-10">
+                <a href="mailto:erinanayla.s.s@gmail.com" class="flex items-center gap-3 group">
+                    <span class="material-symbols-outlined text-[20px] text-on-primary-container">mail</span>
+                    <span class="text-[15px] text-on-primary font-mono break-all">erinanayla.s.s@gmail.com</span>
+                </a>
+                <a href="https://linkedin.com/in/[username]" class="flex items-center gap-3 group">
+                    <span class="material-symbols-outlined text-[20px] text-on-primary-container">share</span>
+                    <span class="text-[15px] text-on-primary">linkedin.com/in/erina-nayla-syakira-salsabila</span>
+                </a>
+                <a href="https://github.com/naylasyakira" class="flex items-center gap-3 group">
+                    <span class="material-symbols-outlined text-[20px] text-on-primary-container">terminal</span>
+                    <span class="text-[15px] text-on-primary">github.com/naylasyakira</span>
+                </a>
+            </div>
+
+            <div class="w-full h-px bg-on-primary-container/20 mt-12 mb-6"></div>
+
+            <p class="text-label-sm text-on-primary-container">© 2026 Erina Nayla Syakira Salsabila. Built with
+                intention.</p>
+        </div>
+    </section>
+    <script>
         // Mobile Menu Toggle Logic
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        
+
         menuBtn.addEventListener('click', () => {
             const isHidden = mobileMenu.classList.contains('hidden');
             if (isHidden) {
@@ -423,10 +544,10 @@ being asked. Curiosity is my default mode.</p>
                 e.preventDefault();
                 mobileMenu.classList.add('hidden');
                 menuBtn.querySelector('span').textContent = 'menu';
-                
+
                 const targetId = this.getAttribute('href');
                 if (targetId === '#') return;
-                
+
                 const targetElement = document.querySelector(targetId);
                 const offset = 80;
                 const elementPosition = targetElement.getBoundingClientRect().top;
@@ -449,12 +570,6 @@ being asked. Curiosity is my default mode.</p>
             }
         });
     </script>
+</body>
 
-
-
-
-
-
-
-
-</body></html>
+</html>
